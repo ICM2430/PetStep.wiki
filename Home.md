@@ -161,7 +161,7 @@
   <li><strong>Descripción:</strong> Como dueño, quiero enviar una solicitud de paseo para que un paseador apto recoja y pasee a mi mascota en el horario que necesito.</li>
 </ul>
 
-<p><em>(Agrega otras historias de usuario según sea necesario.)</em></p>
+
 
 <hr>
 <h2>Diagrama de Clases Principal</h2>
