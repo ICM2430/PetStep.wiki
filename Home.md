@@ -150,7 +150,8 @@
 
 
 <h3>Historias de Usuario</h3>
-
+[Historias de usuario](https://github.com/ICM2430/PetStep/blob/main/Lean%20Canvas.pdf)
+<h4>algunas: </h4>
 <h4>1. Registro de Paseador</h4>
 <ul>
   <li><strong>Descripción:</strong> Como paseador, quiero registrarme en la aplicación para poder ofrecer mis servicios de paseo de perros.</li>
