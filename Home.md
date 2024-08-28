@@ -2,6 +2,53 @@
 <body>
 <!--StartFragment--><h3>Wiki para el Proyecto PetStep - Grupo DevDynamos</h3><hr><h2>Bienvenida</h2><p>¡Bienvenidos a la Wiki del proyecto <strong>PetStep</strong> desarrollado por el grupo <strong>DevDynamos</strong>! Aquí encontrarás toda la información relevante sobre nuestro proyecto, desde los integrantes del equipo hasta los entregables y diagramas de clases.</p><hr><h2>Integrantes del Grupo</h2>
 
+<h3>Tatiana Vivas</h3>
+<p><strong>Estudiante de Ingeniería de Sistemas y Ciencia de Datos</strong></p>
+<ul>
+  <li><strong>Proyectos realizados durante la carrera:</strong></li>
+  <ul>
+    <li>Juego de mecanografía en C.</li>
+    <li>Buscaminas en C++.</li>
+    <li>Sistema de apoyo Scrabble en C++.</li>
+    <li>Servidor TFTP en Python.</li>
+    <li>Sistema en sensores en C.</li>
+    <li>Análisis de datos de Spotify en Python y Observable.</li>
+    <li>Análisis financiero de Apple en Power BI.</li>
+    <li>Mejora de sistema de información usando Bizagi.</li>
+  </ul>
+  <li><strong>Lenguajes de programación:</strong></li>
+  <ul>
+    <li>C/C++</li>
+    <li>Java</li>
+    <li>Python</li>
+    <li>Kotlin</li>
+    <li>R</li>
+    <li>SQL</li>
+  </ul>
+</ul>
+
+<h3>Juan Pablo Cañón</h3>
+<p><strong>Experiencia en gestión y liderazgo en proyectos grupales</strong></p>
+<ul>
+  <li><strong>Proyectos realizados durante la carrera:</strong></li>
+  <ul>
+    <li>Aplicación web de gestión de eventos para ciclistas.</li>
+    <li>Sistema de apoyo Scrabble en C++.</li>
+    <li>Servidor TFTP en Python.</li>
+    <li>Sistema en sensores en C.</li>
+    <li>Apoyo a empresas mediante sistemas de información usando Bizagi.</li>
+    <li>Reconocimiento de emociones con lenguaje natural en Python.</li>
+  </ul>
+  <li><strong>Lenguajes de programación:</strong></li>
+  <ul>
+    <li>C/C++</li>
+    <li>Java</li>
+    <li>Python</li>
+    <li>Kotlin</li>
+    <li>R</li>
+    <li>SQL</li>
+  </ul>
+</ul>
   
 
 </p><hr><h2>Entregables de Casos de Uso e Historias de Usuario</h2><h3>Casos de Uso</h3><h4>1. Monitoreo en Tiempo Real</h4><ul><li><strong>Descripción:</strong> Como dueño, quiero monitorear en tiempo real el paseo de mi mascota para asegurarme de que esté segura durante el paseo.</li></ul><h4>2. Comunicación con el Paseador</h4><ul><li><strong>Descripción:</strong> Como dueño, quiero comunicarme en tiempo real con el paseador vía chat para recibir actualizaciones sobre el paseo.</li></ul><h4>3. Selección de Paseador</h4><ul><li><strong>Descripción:</strong> Como dueño, quiero seleccionar un paseador de una lista para elegir al paseador que mejor se adapte a mis necesidades y las de mi mascota.</li></ul><p><em>(Agrega otros casos de uso según sea necesario.)</em></p><h3>Historias de Usuario</h3><h4>1. Registro de Paseador</h4><ul><li><strong>Descripción:</strong> Como paseador, quiero registrarme en la aplicación para poder ofrecer mis servicios de paseo de perros.</li></ul><h4>2. Solicitar Servicio de Paseo</h4><ul><li><strong>Descripción:</strong> Como dueño, quiero enviar una solicitud de paseo para que un paseador apto recoja y pasee a mi mascota en el horario que necesito.</li></ul><p><em>(Agrega otras historias de usuario según sea necesario.)</em></p><hr><h2>Diagrama de Clases Principal</h2><p><img alt="Diagrama de Clases" src="http://www.plantuml.com/plantuml/png/bLR1Zjis4BthAuWz1jYakUwXIB7P0aKtHT2qAD1BC2R7yWJYZ41IssQ3-jiRqw8ojBdA-cJfyN7cpUCCvJSnGKYJ7pexG8pcFKG49y5ywOmnXZWPSWNCq7iCMnhCc7yoiX4P4DXWJE0aGsyXuH_aqH2JfHDiIxm4zn2j98ZluD-CtLDC-myoaAKqvSIoDx6yOyp8D-RVmh0tZy8Glu6tCD2MB5WIBjBtnYeKO_TVDrVyPvmWa5G5prYhtfBatL7uVgdW0lbBxZb8bNl6Cl8X1UBUiFXDG8q4UAmOMqcYt-r43fp4kpYY9HWmwbNaBGQF3Xm-OLkfxYdNYYjVrcLQTDDm9lIuLwEIWiIta4Hbg5siB5gMCbOESDA7Ljfud1-UTN1_mUTHYDFU_3C_LRPDczc8vxPusLacGo5ZmBBfTWV9s1qavUvPoKlVd_eIzUkf2lmQzXSjJo_yJDn0VqShFJbeBDrn2jX3ix0L1vUg3iDQ5NK0ljD08i4XWuDusRqIm97ywfVasUKg-G5GNO4SuHFkZJy-ADdpKhLvngh-2-Wf8QSQTHWJCQJ3IrqP9sHoqZJwWQHzDZZg1bHhzsZJ543tK7_QGhrSE31Efis0nWlNrul792tbAlszM1ZeCSzB9KClN2XdEmWaCmZtPVWB12aZbQ14w4TrsVucgLnbjQAoSB6YuaTfcbL3ocXKgGkeWpaAQCzFUIS1xc8Y3muqFT4enhnwPSha6Z5wKiitnkTV9QZrcQp4QKBRWwPR9S0uSPgEqVFJG0vSO_KsVwjQ-txoiA6oJKsEHyxpjEftutEsKbt3g7R53VtYHma9F26dLXbtZA4dkAY69V7LwojpVVrZ_fq_kZSc4JBM7Bc-DbS_l7pvukhq2t5ZF31-Wfh_Ok7dU_ahIqOCy17voRZDXhan0IrjiEjA7wmerfGiu7KEN9o_CQD4rBJrkcn0wBgoUqNjJ55YgrYrvfBz6D_1nr726bzP0P5wFco1rePcnSHsc3xZIeBywNeUSxbZYk7TAQVXuWOYECa7twYj5vNwdA1lyqnya66o0HhK-PejL8SHsO93XgxbaIucKZ_bOlgdZcg7TYVvfCv8fwrAxaZijFPvXuwgosbpTN1DxdIfkHzRmM6Dffkgwt87rFrT_fOSsbJuUDe5Qbk4_40mr_uy9dHTEGJDrFCA0Reto6xom_y0"></p></p><!--EndFragment-->
