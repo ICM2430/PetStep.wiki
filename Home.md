@@ -86,7 +86,23 @@
 <h3>Daniel Perez</h3>
 
 <p><img alt="Foto Dani Perez" src="https://github.com/user-attachments/assets/ff92a291-18e0-4f6c-a768-d589d039fb7e"></p>
-
+<p><strong>Estudiante de Ingeniería de Sistemas</strong></p>
+<ul>
+  <li><strong>Proyectos realizados durante la carrera:</strong></li>
+  <ul>
+    <li>Juego interactivo de seguridad vial</li>
+    <li>Sistema de apoyo Scrabble</li>
+    <li>Sistema de sensores para laboratorio</li>
+    <li>Sistema de nominas</li>
+  </ul>
+ <li><strong>Lenguajes de programación:</strong></li>
+  <ul>
+    <li>C/C++</li>
+    <li>Java</li>
+    <li>Python</li>
+    <li>Kotlin</li>
+    <li>C#</li>
+    <li>SQL</li>
 </p>
 <hr>
 
