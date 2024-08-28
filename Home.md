@@ -50,8 +50,9 @@
   </ul>
 </ul>
   
+
 <h3>Daniel Sandoval Sanabria</h3>
-![1719443057629](https://github.com/user-attachments/assets/a65a1f13-64f1-4368-8c28-e95b7e736c0d)
+<p><img alt="Diagrama de Clases" src="https://github.com/user-attachments/assets/a69f287d-b6fc-49ed-a2f3-fa9323170682"></p>
 
 <p><strong>Estudiante de Ingeniería de Sistemas</strong></p>
 <ul>
