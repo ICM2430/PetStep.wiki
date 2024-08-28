@@ -148,7 +148,6 @@
   <li><strong>Descripción:</strong> Como dueño, quiero seleccionar un paseador de una lista para elegir al paseador que mejor se adapte a mis necesidades y las de mi mascota.</li>
 </ul>
 
-<p><em>(Agrega otros casos de uso según sea necesario.)</em></p>
 
 <h3>Historias de Usuario</h3>
 
