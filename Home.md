@@ -80,6 +80,13 @@
     <li>SQL</li>
   </ul>
 </ul>
+
+
+
+<h3>Daniel Perez</h3>
+
+<p><img alt="Foto Dani Perez" src="https://github.com/user-attachments/assets/ff92a291-18e0-4f6c-a768-d589d039fb7e"></p>
+
 </p>
 <hr>
 
