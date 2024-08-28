@@ -151,7 +151,8 @@
 
 <h3>Historias de Usuario</h3>
 <a href="https://github.com/ICM2430/PetStep/blob/main/Lean%20Canvas.pdf">Historias de usuario</a>
-<h4>algunas: </h4>
+
+
 <h4>1. Registro de Paseador</h4>
 <ul>
   <li><strong>Descripción:</strong> Como paseador, quiero registrarme en la aplicación para poder ofrecer mis servicios de paseo de perros.</li>
@@ -161,6 +162,60 @@
 <ul>
   <li><strong>Descripción:</strong> Como dueño, quiero enviar una solicitud de paseo para que un paseador apto recoja y pasee a mi mascota en el horario que necesito.</li>
 </ul>
+
+<h4>3. Selección de Paseador</h4>
+<ul>
+  <li><strong>Descripción:</strong> Como dueño Quiero seleccionar un paseador de una lista Para elegir al paseador que mejor se adapte a mis necesidades y las de mi mascota</li>
+</ul>
+
+<h4>4. Registro de paseador</h4>
+<ul>
+  <li><strong>Descripción:</strong> Como paseador Quiero registrarme en la aplicación Para poder ofrecer mis servicios de paseo de perros</li>
+</ul>
+
+<h4>5. Solicitar Servicio de Paseo</h4>
+<ul>
+  <li><strong>Descripción:</strong>Como dueño Quiero enviar una solicitud de paseo Para que un paseador apto, recoja y pasee a mi mascota en el horario que necesito</li>
+</ul>
+
+<h4>6. Personalizacion de perfil</h4>
+<ul>
+  <li><strong>Descripción:</strong> Como dueño Quiero dar a conocer más información de mi y mis mascotas Para que el paseador tenga la seguridad en el usuario que contrató sus servicios.</li>
+</ul>
+
+<h4>7. Pago del Servicio</h4>
+<ul>
+  <li><strong>Descripción:</strong>Como dueño Quiero realizar el pago del servicio directamente a través de la aplicación Para facilitar la transacción y  seguridad en mi pago
+</li>
+</ul>
+
+<h4>8. Recepción de Mascota</h4>
+<ul>
+  <li><strong>Descripción:</strong> Como paseador Quiero marcar cuando recojo y entrego la mascota Para llevar un registro preciso durante los paseos</li>
+</ul>
+
+<h4>9. Evaluar paseador</h4>
+<ul>
+  <li><strong>Descripción:</strong> Como dueño Quiero seleccionar un paseador que haya contratado Para poder evaluarlo según su calidad </li>
+</ul>
+
+<h4>10. Registro </h4>
+<ul>
+  <li><strong>Descripción:</strong>Como dueño Quiero agregar y registrar mis mascotas en la app Para encontrar a alguien que se encargue de mi perro cuando yo no puedo.
+</li>
+</ul>
+
+<h4>11. Detalles del paseo</h4>
+<ul>
+  <li><strong>Descripción:</strong> Como paseador Quiero compartir mi ubicación y detalles con el dueño Para hacerle saber al dueño dónde esta su mascota en todo momento
+</li>
+</ul>
+<h4>12. personalización de perfil </h4>
+<ul>
+  <li><strong>Descripción:</strong> Como paseador Quiero actualizar o editar la información mi perfil Para que los dueños puedan visualizar mi desempeño como trabajador
+</li>
+</ul>
+
 
 
 
