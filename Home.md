@@ -103,6 +103,28 @@
     <li>Kotlin</li>
     <li>C#</li>
     <li>SQL</li>
+  </ul>
+</ul>
+
+<h3>Andrés Rincón</h3>
+
+<p><img alt="Foto Andrés" src="https://github.com/user-attachments/assets/4f81aa68-e8b3-4aac-b85f-21b471edd6e8"></p>
+
+<p><strong>Estudiante de Ingeniería de Sistemas</strong></p>
+<ul>
+  <li><strong>Proyectos realizados durante la carrera:</strong></li>
+  <ul>
+    <li>Risk en C++</li>
+    <li>Pagina para planificación y organización de eventos</li>
+    <li>ERP veterinario </li>
+  </ul>
+ <li><strong>Lenguajes de programación:</strong></li>
+  <ul>
+    <li>C/C++</li>
+    <li>Java</li>
+    <li>Python</li>
+    <li>Kotlin</li>
+
 </p>
 <hr>
 
