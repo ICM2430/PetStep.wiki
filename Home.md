@@ -3,6 +3,9 @@
 <!--StartFragment--><h3>Wiki para el Proyecto PetStep - Grupo DevDynamos</h3><hr><h2>Bienvenida</h2><p>¡Bienvenidos a la Wiki del proyecto <strong>PetStep</strong> desarrollado por el grupo <strong>DevDynamos</strong>! Aquí encontrarás toda la información relevante sobre nuestro proyecto, desde los integrantes del equipo hasta los entregables y diagramas de clases.</p><hr><h2>Integrantes del Grupo</h2>
 
 <h3>Tatiana Vivas</h3>
+
+<p><img alt="Foto Tatis" src="https://github.com/user-attachments/assets/c88f5df0-6695-465c-8ca1-307d3957a8f7"></p>
+
 <p><strong>Estudiante de Ingeniería de Sistemas y Ciencia de Datos</strong></p>
 <ul>
   <li><strong>Proyectos realizados durante la carrera:</strong></li>
@@ -28,6 +31,10 @@
 </ul>
 
 <h3>Juan Pablo Cañón</h3>
+
+<p><img alt="Foto Juanpa" src="https://github.com/user-attachments/assets/9bdf24aa-f1bc-48bd-94f0-2c9f1bea70e3"></p>
+
+
 <p><strong>Estudiante de Ingeniería de Sistemas</strong></p>
 <ul>
   <li><strong>Proyectos realizados durante la carrera:</strong></li>
@@ -52,7 +59,7 @@
   
 
 <h3>Daniel Sandoval Sanabria</h3>
-<p><img alt="Diagrama de Clases" src="https://github.com/user-attachments/assets/a69f287d-b6fc-49ed-a2f3-fa9323170682"></p>
+<p><img alt="Foto Dani Sando" src="https://github.com/user-attachments/assets/a69f287d-b6fc-49ed-a2f3-fa9323170682"></p>
 
 <p><strong>Estudiante de Ingeniería de Sistemas</strong></p>
 <ul>
