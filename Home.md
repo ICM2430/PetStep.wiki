@@ -50,9 +50,32 @@
   </ul>
 </ul>
   
+<h3>Daniel Sandoval Sanabria</h3>
+![1719443057629](https://github.com/user-attachments/assets/a65a1f13-64f1-4368-8c28-e95b7e736c0d)
 
+<p><strong>Estudiante de Ingeniería de Sistemas</strong></p>
+<ul>
+  <li><strong>Proyectos realizados durante la carrera:</strong></li>
+  <ul>
+    <li>Aplicación de parqueaderos</li>
+    <li>Netflix clone</li>
+    <li>Sistema en sensores en C.</li>
+  </ul>
+  <li><strong>Lenguajes de programación:</strong></li>
+  <ul>
+    <li>C/C++</li>
+    <li>Java</li>
+    <li>Python/Django</li>
+    <li>Kotlin</li>
+    <li>R</li>
+    <li>Typescript</li>
+    <li>SQL</li>
+  </ul>
+</ul>
 </p>
 <hr>
+
+
 <h2>Entregables de Casos de Uso e Historias de Usuario</h2>
 
 <h3>Casos de Uso</h3>
