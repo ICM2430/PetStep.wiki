@@ -150,7 +150,7 @@
 
 
 <h3>Historias de Usuario</h3>
-[Historias de usuario](https://github.com/ICM2430/PetStep/blob/main/Lean%20Canvas.pdf)
+<a href="https://github.com/ICM2430/PetStep/blob/main/Lean%20Canvas.pdf">Historias de usuario</a>
 <h4>algunas: </h4>
 <h4>1. Registro de Paseador</h4>
 <ul>
