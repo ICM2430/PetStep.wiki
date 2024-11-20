@@ -182,29 +182,23 @@
   <li><strong>Descripción:</strong> Como dueño Quiero dar a conocer más información de mi y mis mascotas Para que el paseador tenga la seguridad en el usuario que contrató sus servicios.</li>
 </ul>
 
-<h4>7. Pago del Servicio</h4>
-<ul>
-  <li><strong>Descripción:</strong>Como dueño Quiero realizar el pago del servicio directamente a través de la aplicación Para facilitar la transacción y  seguridad en mi pago
-</li>
-</ul>
-
-<h4>8. Recepción de Mascota</h4>
+<h4>7. Recepción de Mascota</h4>
 <ul>
   <li><strong>Descripción:</strong> Como paseador Quiero marcar cuando recojo y entrego la mascota Para llevar un registro preciso durante los paseos</li>
 </ul>
 
-<h4>9. Evaluar paseador</h4>
+<h4>8. Evaluar paseador</h4>
 <ul>
   <li><strong>Descripción:</strong> Como dueño Quiero seleccionar un paseador que haya contratado Para poder evaluarlo según su calidad </li>
 </ul>
 
-<h4>10. Registro </h4>
+<h4>9. Registro </h4>
 <ul>
   <li><strong>Descripción:</strong>Como dueño Quiero agregar y registrar mis mascotas en la app Para encontrar a alguien que se encargue de mi perro cuando yo no puedo.
 </li>
 </ul>
 
-<h4>11. Detalles del paseo</h4>
+<h4>10. Detalles del paseo</h4>
 <ul>
   <li><strong>Descripción:</strong> Como paseador Quiero compartir mi ubicación y detalles con el dueño Para hacerle saber al dueño dónde esta su mascota en todo momento
 </li>
@@ -220,7 +214,7 @@
 
 <hr>
 <h2>Diagrama de Clases Principal</h2>
-<p><img alt="Diagrama de Clases" src="http://www.plantuml.com/plantuml/png/bLR1Zjis4BthAuWz1jYakUwXIB7P0aKtHT2qAD1BC2R7yWJYZ41IssQ3-jiRqw8ojBdA-cJfyN7cpUCCvJSnGKYJ7pexG8pcFKG49y5ywOmnXZWPSWNCq7iCMnhCc7yoiX4P4DXWJE0aGsyXuH_aqH2JfHDiIxm4zn2j98ZluD-CtLDC-myoaAKqvSIoDx6yOyp8D-RVmh0tZy8Glu6tCD2MB5WIBjBtnYeKO_TVDrVyPvmWa5G5prYhtfBatL7uVgdW0lbBxZb8bNl6Cl8X1UBUiFXDG8q4UAmOMqcYt-r43fp4kpYY9HWmwbNaBGQF3Xm-OLkfxYdNYYjVrcLQTDDm9lIuLwEIWiIta4Hbg5siB5gMCbOESDA7Ljfud1-UTN1_mUTHYDFU_3C_LRPDczc8vxPusLacGo5ZmBBfTWV9s1qavUvPoKlVd_eIzUkf2lmQzXSjJo_yJDn0VqShFJbeBDrn2jX3ix0L1vUg3iDQ5NK0ljD08i4XWuDusRqIm97ywfVasUKg-G5GNO4SuHFkZJy-ADdpKhLvngh-2-Wf8QSQTHWJCQJ3IrqP9sHoqZJwWQHzDZZg1bHhzsZJ543tK7_QGhrSE31Efis0nWlNrul792tbAlszM1ZeCSzB9KClN2XdEmWaCmZtPVWB12aZbQ14w4TrsVucgLnbjQAoSB6YuaTfcbL3ocXKgGkeWpaAQCzFUIS1xc8Y3muqFT4enhnwPSha6Z5wKiitnkTV9QZrcQp4QKBRWwPR9S0uSPgEqVFJG0vSO_KsVwjQ-txoiA6oJKsEHyxpjEftutEsKbt3g7R53VtYHma9F26dLXbtZA4dkAY69V7LwojpVVrZ_fq_kZSc4JBM7Bc-DbS_l7pvukhq2t5ZF31-Wfh_Ok7dU_ahIqOCy17voRZDXhan0IrjiEjA7wmerfGiu7KEN9o_CQD4rBJrkcn0wBgoUqNjJ55YgrYrvfBz6D_1nr726bzP0P5wFco1rePcnSHsc3xZIeBywNeUSxbZYk7TAQVXuWOYECa7twYj5vNwdA1lyqnya66o0HhK-PejL8SHsO93XgxbaIucKZ_bOlgdZcg7TYVvfCv8fwrAxaZijFPvXuwgosbpTN1DxdIfkHzRmM6Dffkgwt87rFrT_fOSsbJuUDe5Qbk4_40mr_uy9dHTEGJDrFCA0Reto6xom_y0"></p>
+
 <!--EndFragment-->
 </body>
 </html>
