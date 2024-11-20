@@ -214,7 +214,7 @@
 
 <hr>
 <h2>Diagrama de Clases Principal</h2>
-
+<p><img src= "https://github.com/ICM2430/PetStep/blob/main/ClassDiagramPetStep.jpg"</p>
 <!--EndFragment-->
 </body>
 </html>
